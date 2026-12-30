@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101b23" />
+    <title>A little note for you</title>
+    <link rel="stylesheet" href="site.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body class="welcome-page">
+    <div class="sky" aria-hidden="true"></div>
+    <div class="rose-field" aria-hidden="true"></div>
+    <main class="welcome-layout">
+      <div class="welcome-card">
+        <span class="eyebrow"><span class="eyebrow-star" aria-hidden="true">✦</span> a little something from me</span>
+        <div class="apology-sticker">
+          <img src="assets/sorry-cat.gif" alt="Animated pink kitten with a bow, asking for forgiveness" width="498" height="498" />
+          <span class="sticker-bubble">forgive me?</span>
+        </div>
+        <h1>Hi, Pangga<span class="period">.</span></h1>
+        <p class="welcome-message">Please spare me some time.</p>
+        <p class="welcome-description">I'm sorry, baby. I messed up, and I regret what I did, SO MUCH!! T^T</p>
+        <div class="welcome-actions">
+          <a class="button button-primary" href="flower.html">Okay, I forgive you</a>
+          <button class="button button-secondary" type="button" id="thinking-button" aria-haspopup="dialog" aria-controls="plea-dialog">No, dako kaykog kalain nmo</button>
+        </div>
+      </div>
+    </main>
+    <dialog id="plea-dialog" class="plea-dialog" aria-labelledby="plea-title" aria-describedby="plea-message">
+      <div class="plea-card">
+        <button class="plea-close" type="button" aria-label="Close message">×</button>
+        <span class="eyebrow"><span class="eyebrow-star" aria-hidden="true">✦</span> one little request</span>
+        <h2 id="plea-title">Please hear me out</h2>
+        <p id="plea-message">I knew you would click that, but can you please hear me out for a sec? Please give me a chance.</p>
+        <img class="plea-sticker" src="assets/begging-cat.gif" alt="Animated kitten clasping its paws and begging" width="498" height="498" />
+        <a class="button button-primary plea-continue" href="flower.html">Okay fine</a>
+      </div>
+    </dialog>
+  </body>
+</html>
